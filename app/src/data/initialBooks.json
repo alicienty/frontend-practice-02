@@ -1,0 +1,66 @@
+[
+  {
+    "id": "book-00474e709130e611",
+    "title": "Дарий Великий не в порядке",
+    "author": "Адиб Хоррам",
+    "category": "Книги для подростков",
+    "priority": "high",
+    "completed": true
+  },
+  {
+    "id": "book-00825a0a69ae9d33",
+    "title": "Чаща",
+    "author": "Наоми Новик",
+    "category": "Книги для подростков",
+    "priority": "medium",
+    "completed": false
+  },
+  {
+    "id": "book-0089e81c29e14001",
+    "title": "Вьюрки",
+    "author": "Дарья Бобылева",
+    "category": "Ужасы, мистика",
+    "priority": "low",
+    "completed": false
+  },
+  {
+    "id": "book-009c9f227335fc05",
+    "title": "Оковы для призрака",
+    "author": "Райчел Мид",
+    "category": "Книги для подростков",
+    "priority": "high",
+    "completed": false
+  },
+  {
+    "id": "book-00e79275f89d75d8",
+    "title": "Беглянка",
+    "author": "Элис Манро",
+    "category": "Современная проза",
+    "priority": "medium",
+    "completed": true
+  },
+  {
+    "id": "book-00fe47330a8dfcfc",
+    "title": "Норвежский лес",
+    "author": "Харуки Мураками",
+    "category": "Зарубежная литература",
+    "priority": "low",
+    "completed": false
+  },
+  {
+    "id": "book-0107c8da0a9e1389",
+    "title": "Дорога в тысячу ли",
+    "author": "Мин Чжин Ли",
+    "category": "Исторический роман",
+    "priority": "high",
+    "completed": true
+  },
+  {
+    "id": "book-010c59ea135c3159",
+    "title": "С жизнью наедине",
+    "author": "Кристин Ханна",
+    "category": "Современная проза",
+    "priority": "medium",
+    "completed": false
+  }
+]
